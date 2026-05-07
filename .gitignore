@@ -1,0 +1,18 @@
+# Intellij files
+.idea/
+# Vs Code files
+.vscode/
+# Maven buil folder
+target/
+# Os files
+.DS_Store
+Thumbs.db
+# Logs
+*.log
+# Compiled class files
+*.class
+# Temporary files
+*.tmp
+# Environment files
+.env
+Test_pack.pdf
